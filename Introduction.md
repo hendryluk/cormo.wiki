@@ -37,6 +37,10 @@ public class HelloController
    }
 }
 ```
+Notice that it is not necessary to create a controller or property to inject one component to another. Cormo can access an injected field directly (even if it's private), which sometimes helps eliminate some wasteful code. The name of the field is arbitrary. It's the field's type that determines what is injected.
+
+At system initialization time, the container must validate that exactly one component exists which satisfies each injection point. In our example, if no implementation of IGreeter is available — if the dll that contains Greeter class was not deployed — the container would inform us of an unsatisfied dependency. If more than one implementation of IGreeter were available, the container would inform us of the ambiguous dependency.
+
 Alternatively we may obtain an instance of IGreeter programatically from an injected instance of IInstance, parameterized with the component type:
 ```csharp
    [Inject] IInstance<IGreeter> _greeter;
@@ -47,9 +51,6 @@ Alternatively we may obtain an instance of IGreeter programatically from an inje
       return _greeter.Value.Greet(name);
    }
 ```
-
-Notice that it is not necessary to create a controller or property to inject one component to another. Cormo can access an injected field directly (even if it's private), which sometimes helps eliminate some wasteful code. The name of the field is arbitrary. It's the field's type that determines what is injected.
-
-At system initialization time, the container must validate that exactly one component exists which satisfies each injection point. In our example, if no implementation of IGreeter is available — if the dll that contains Greeter class was not deployed — the container would inform us of an unsatisfied dependency. If more than one implementation of IGreeter were available, the container would inform us of the ambiguous dependency.
+> IInstance<IGreeter> also extends IEnumerable<IGreeter>, which allows you to inject multiple instances of IGreeter.
 
 Before we get too deep in the details, let's pause and examine a component's anatomy. What aspects of the component are significant, and what gives it its identity? Instead of just giving examples of components, we're going to define what makes something a component.
