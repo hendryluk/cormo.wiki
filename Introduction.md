@@ -51,6 +51,6 @@ Alternatively we may obtain an instance of IGreeter programatically from an inje
       return _greeter.Value.Greet(name);
    }
 ```
-> IInstance<IGreeter> also extends IEnumerable<IGreeter>, which allows you to inject multiple instances of IGreeter.
+`IInstance<IGreeter>` also extends `IEnumerable<IGreeter>`, which allows you to inject multiple instances of IGreeter.
 
 Before we get too deep in the details, let's pause and examine a component's anatomy. What aspects of the component are significant, and what gives it its identity? Instead of just giving examples of components, we're going to define what makes something a component.
