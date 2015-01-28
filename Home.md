@@ -1,1 +1,1 @@
-Welcome to the cormo wiki!
+[Introduction](../introduction)
