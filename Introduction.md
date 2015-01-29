@@ -45,7 +45,7 @@ Alternatively we may obtain an instance of IGreeter programatically from an inje
 ```csharp
    [Inject] IInstance<IGreeter> _greeter;
    
-   [Route("hello")]
+   [Route("hello"), HttpGet]
    public string Hello(string name)
    {
       return _greeter.Value.Greet(name);
