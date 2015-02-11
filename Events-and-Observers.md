@@ -1,3 +1,5 @@
+Reference: https://docs.jboss.org/weld/reference/latest/en-US/html/events.html
+
 ### Example
 ```csharp
 // This component triggers an event
