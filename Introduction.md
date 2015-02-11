@@ -53,9 +53,7 @@ Alternatively we may obtain an instance of IGreeter programatically from an inje
 ```
 `IInstance<IGreeter>` also extends `IEnumerable<IGreeter>`, which allows you to inject multiple instances of IGreeter.
 
-Before we get too deep in the details, let's pause and examine a component's anatomy. What aspects of the component are significant, and what gives it its identity? Instead of just giving examples of components, we're going to define what makes something a component.
-
-You can also create your component from a Producer method.
+Another way to define your component is by creating a Producer method.
 ```csharp
 public class GreeterProducer
 {
@@ -70,6 +68,8 @@ The injection code remains unchanged:
 ```csharp
 [Inject] IGreeter _greeter;
 ```
+
+Before we get too deep in the details, let's pause and examine a component's anatomy. What aspects of the component are significant, and what gives it its identity? Instead of just giving examples of components, we're going to define what makes something a component.
 
 Credit:
 https://docs.jboss.org/weld/reference/2.1.0.Final/en-US/html/intro.html
