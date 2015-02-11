@@ -55,5 +55,21 @@ Alternatively we may obtain an instance of IGreeter programatically from an inje
 
 Before we get too deep in the details, let's pause and examine a component's anatomy. What aspects of the component are significant, and what gives it its identity? Instead of just giving examples of components, we're going to define what makes something a component.
 
+You can also create your component from a Producer method.
+```csharp
+public class GreeterProducer
+{
+   [Produces] Greeter GetGreeter(MyOtherDependency foo)
+   {
+      return new Greeter("sheep", foo);
+   }
+}
+```
+
+The injection code remains unchanged:
+```csharp
+[Inject] IGreeter _greeter;
+```
+
 Credit:
 https://docs.jboss.org/weld/reference/2.1.0.Final/en-US/html/intro.html
