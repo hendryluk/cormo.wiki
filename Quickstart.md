@@ -65,6 +65,6 @@ public class WebApiConfiguration
   }
 }
 ```
-See "Dependency Injection" for more.
+See [Dependency Injection intro](../introduction) for more.
 
 Note: Marking your class with [Configuration] ensures your class gets executed before the application starts.
