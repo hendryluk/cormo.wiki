@@ -8,8 +8,9 @@ Cormo's main objectives:
 - [Quickstart](quickstart)
 - [CDI Introduction](introduction)
 - [Entity Framework](Cormo.Data.EntityFramework)
-- [Events and Observers] (Events-and-Observers)
-- [Interceptors] (interceptors)
+- [Events and Observers](Events-and-Observers)
+- [Interceptors](interceptors)
+- [Scopes and Contexts](Scopes-and-Contexts)
 
 ## Further Reading
 The current state of Cormo's documentation is pretty sad. Well luckily the specs and frameworks that Cormo is based on come with great documentations. A lot in those documentations are applicable to Cormo (or what Cormo will come to be), so check them out. Just replace the word "Bean" with "Component".
