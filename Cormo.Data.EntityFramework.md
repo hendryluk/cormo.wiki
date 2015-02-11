@@ -22,6 +22,13 @@ public class ProductsController
   }
 }
 ```
+By default, it will create a SqlServer database file: App_Data/default.mdf. To override this, add a "Default" connection string on your web.config/app.config.
+To use a different connection name (other than default), or to have multiple connection strings, you can use [EntityContext] attribute at injection time. E.g.:
+```csharp
+[Inject, EntityContext("SalesDb")] IDataSet<Product> _products;
+[Inject, EntityContext("ContactsDb")] IDataSet<Person> _people;
+```
+
 
 ## Transactions
 ```csharp
