@@ -1,4 +1,3 @@
-# Getting Started
 To start a new web project, start an *empty* ASP.NET project (do not pick any template e.g. MVC or WebAPI. They're bloated!).
 
 Then NuGet:
