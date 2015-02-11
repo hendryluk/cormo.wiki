@@ -5,11 +5,11 @@ Cormo's main objectives:
 * Remove ceremonies out of writing code. Cormo aims to provide an environment to develop and host modules that you can pick and plug onto your application to speed up development and take care of plumbing works so you don't have to. Writing code shouldn't be so hard: configuring IoC, ORM, auditing, security, messaging, events, logging, transactions, scheduling, health-monitoring, etc, I want to only need to say so and they just happen. [Spring-Boot](http://projects.spring.io/spring-boot/) is a great framework that currently offers such capability, and Cormo tries to bring it to .NET environment.
 
 ## Browse:
-- [Quickstart](../quickstart)
-- [CDI Introduction](../introduction)
-- [Entity Framework](../Cormo.Data.EntityFramework)
-- [Events and Observers] (../Events-and-Observers)
-- [Interceptors] (../interceptors)
+- [Quickstart](quickstart)
+- [CDI Introduction](introduction)
+- [Entity Framework](Cormo.Data.EntityFramework)
+- [Events and Observers] (Events-and-Observers)
+- [Interceptors] (interceptors)
 
 ## Further Reading
 The current state of Cormo's documentation is pretty sad. Well luckily the specs and frameworks that Cormo is based on come with great documentations. A lot in those documentations are applicable to Cormo (or what Cormo will come to be), so check them out. Just replace the word "Bean" with "Component".
