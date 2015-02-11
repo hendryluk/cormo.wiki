@@ -1,6 +1,6 @@
 Ref: https://docs.jboss.org/weld/reference/latest/en-US/html/scopescontexts.html
 
-There are a number of built-in scopes defined in the CDI specs. Cormo have implemented a handful of them:
+There are a number of built-in scopes defined in the CDI specs. Cormo has implemented just a handful of them:
 - Pseudo-scopes:
   * **[Dependent]**
   * **[Singleton]**
