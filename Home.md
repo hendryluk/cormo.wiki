@@ -1,4 +1,4 @@
-- [Introduction](../quickstart)
+- [Quickstart](../quickstart)
 - [CDI Introduction](../introduction)
 - [Entity Framework](../Cormo.Data.EntityFramework)
 - [Events and Observers] (../Events-and-Observers)
