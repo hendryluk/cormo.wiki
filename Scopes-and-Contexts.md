@@ -5,8 +5,8 @@ There are a number of built-in scopes defined in the CDI specs. Cormo have imple
   * [Dependent]
   * [Singleton]
 - Normal-scope
-  * [RequestScoped]. Cormo.Web is currently the only implementation, which attaches this scope against Http request context
-  * [SessionScoped]. Cormo.Web is currently the only implementation, which attaches this scope against Http session
+  * [RequestScoped]. Cormo.Web currently provides the only implementation, which attaches this scope against Http request context. Cormo.Messaging will also provide an implementation which attaches this scope with each message.
+  * [SessionScoped]. Cormo.Web currently provides the only implementation, which attaches this scope against Http session. Como.Messaging will also provide an implementation which attaches the scope within the context of an EIP flow (e.g. with ESB or Spring Integration)
 
 ### Example:
 ```csharp
