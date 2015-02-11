@@ -57,9 +57,9 @@ Another way to define your component is by creating a Producer method.
 ```csharp
 public class GreeterProducer
 {
-   [Produces] Greeter GetGreeter(MyOtherDependency foo)
+   [Produces] Greeter GetGreeter(MyOtherDependency foo, OtherThing bar)
    {
-      return new Greeter("sheep", foo);
+      return new Greeter("sheep", foo) { Bar = bar };
    }
 }
 ```
