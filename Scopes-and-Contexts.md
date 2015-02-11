@@ -2,11 +2,11 @@ Ref: https://docs.jboss.org/weld/reference/latest/en-US/html/scopescontexts.html
 
 There are a number of built-in scopes defined in the CDI specs. Cormo have implemented a handful of them:
 - Pseudo-scopes:
-  * [Dependent]
-  * [Singleton]
+  * **[Dependent]**
+  * **[Singleton]**
 - Normal-scope
-  * [RequestScoped]. Cormo.Web currently provides the only implementation, which attaches this scope against Http request context. Cormo.Messaging will also provide an implementation which attaches this scope with each message.
-  * [SessionScoped]. Cormo.Web currently provides the only implementation, which attaches this scope against Http session. Como.Messaging will also provide an implementation which attaches the scope within the context of an EIP flow (e.g. with ESB or Spring Integration)
+  * **[RequestScoped]**. Currently only 1 implementation: Cormo.Web attaches this scope against Http request context. In near future Cormo.Messaging will also provide another implementation which attaches this scope with each message.
+  * **[SessionScoped]**. Currently only 1 implementation: Cormo.Web attaches this scope against Http session. In near future Como.Messaging will also provide an implementation which attaches this scope within the context of an EIP flow (e.g. with ESB or Spring Integration using "session variable" or claim-check)
 
 ### Example:
 ```csharp
