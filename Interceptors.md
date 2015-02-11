@@ -1,4 +1,6 @@
-Example
+Reference:https://docs.jboss.org/weld/reference/1.0.0/en-US/html/interceptors.html
+
+### Example
 ```csharp
 [Logged]
 public class LoggingInterceptor: IAroundInvokeInterceptor
