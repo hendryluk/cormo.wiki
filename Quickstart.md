@@ -39,6 +39,8 @@ public class Greeter
 ```
 Of course you could also use interfaces but it's not required. You could also put [Inject] on constructors, fields, methods, and properties. Open generic types and constraints are also supported (TODO: example).
 
+[Read more about Dependency Injection](../introduction).
+
 TODO: explain [Inject], [Produce], [Qualifier], [PostConstruct], [PreDeploy]
 
 # Tweaking Your Plumbing
