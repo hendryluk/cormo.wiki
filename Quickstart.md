@@ -39,7 +39,7 @@ public class Greeter
 ```
 Of course you could also use interfaces but it's not required. You could also put [Inject] on constructors, fields, methods, and properties. Open generic types and constraints are also supported (TODO: example).
 
-[Read more about Dependency Injection](../introduction).
+[Read more about Dependency Injection](introduction).
 
 TODO: explain [Inject], [Produce], [Qualifier], [PostConstruct], [PreDeploy]
 
@@ -65,6 +65,6 @@ public class WebApiConfiguration
   }
 }
 ```
-See [Dependency Injection intro](../introduction) for more.
+See [Dependency Injection intro](introduction) for more.
 
 Note: Marking your class with [Configuration] ensures your class gets executed before the application starts.
