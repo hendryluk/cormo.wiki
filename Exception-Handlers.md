@@ -20,7 +20,7 @@ public virtual void OnNotFoundException(
 
 The [ExceptionHandled] attribute can also be used on properties as well as on the class level (in this case: the MyComponent class). 
 
-### Cormo.Web support
+### Cormo.Web Support
 Cormo.Web comes with exception support as the following:
 1. if a web-api action throws an uncaught exception, exception-handling will be triggered. You do *not* need any [ExceptionHandling] attribute for this to happen.
 2. The module produces [CatchResource] HttpResponseMessage that you can inject, e.g. into your exception handlers. This value will be used to set/override the response of the current request.
