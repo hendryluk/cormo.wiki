@@ -1,4 +1,4 @@
-Reference: http://docs.jboss.org/seam/3/catch/latest/reference/en-US/html/catch-client_usage.html#client_usage.annotations
+Reference: http://docs.jboss.org/seam/3/solder/snapshot/reference/en-US/html/part5.html
 
 ### Example
 ```csharp
