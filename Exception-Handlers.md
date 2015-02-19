@@ -1,5 +1,6 @@
 Reference: http://docs.jboss.org/seam/3/catch/latest/reference/en-US/html/catch-client_usage.html#client_usage.annotations
 
+### Example
 ```csharp
 public class MyComponent
 {
